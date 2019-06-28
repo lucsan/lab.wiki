@@ -32,7 +32,7 @@ The 🚂'engine' is started when ___start()___ is called via the command line us
 
 The start function is quite simple. A server (`http.createServer().listen()`) is created and told to listen to the browser.
 
-The `onRequest()` function is injected into createServer with the request.on event handler, which waits eagerly to receive input (ie: a uri).
+The `onRequest()` function is injected into `createServer` with the `request.on` event handler, which waits eagerly to receive input (ie: a uri).
 
 ```javascript
 function start () {
